@@ -22,6 +22,8 @@ gem "gelf"
 gem "honeybadger"
 # [optional] Kafka appender
 gem "ruby-kafka"
+# [optional] Rollbar appender
+gem "rollbar"
 # [optional] MongoDB appender
 gem "base64"
 gem "mongo"

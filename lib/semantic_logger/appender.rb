@@ -20,6 +20,7 @@ module SemanticLogger
     autoload :NewRelicLogs,        "semantic_logger/appender/new_relic_logs"
     autoload :OpenTelemetry,       "semantic_logger/appender/open_telemetry"
     autoload :Rabbitmq,            "semantic_logger/appender/rabbitmq"
+    autoload :Rollbar,             "semantic_logger/appender/rollbar"
     autoload :Splunk,              "semantic_logger/appender/splunk"
     autoload :SplunkHttp,          "semantic_logger/appender/splunk_http"
     autoload :Syslog,              "semantic_logger/appender/syslog"
