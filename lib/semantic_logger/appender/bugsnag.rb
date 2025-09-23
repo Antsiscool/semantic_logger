@@ -1,5 +1,5 @@
 begin
-  require "bugsnag"
+require "bugsnag"
 rescue LoadError
   raise LoadError, 'Gem bugsnag is required for logging purposes. Please add the gem "bugsnag" to your Gemfile.'
 end

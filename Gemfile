@@ -44,4 +44,7 @@ gem "syslog_protocol"
 # [optional] CloudWatch Logs appender
 gem "aws-sdk-cloudwatchlogs"
 
+# [optional] Rollbar appender
+gem "rollbar"
+
 gem "rubocop", "~> 1.79.0", require: false
